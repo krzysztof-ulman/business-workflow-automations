@@ -20,7 +20,12 @@ Both workflows are started manually when the input data is ready.
 The figures below describe operational scale. They are not measured time savings or financial savings.
 
 ## Projects
+### Detailed project documentation
 
+| Project | Description | Documentation |
+|---|---|---|
+| Supplier Missing-Document Notifications | Supplier-specific HTML tables requesting missing documents | [View project](projects/supplier-missing-document-notifications/README.md) |
+| Supplier Excel Template Distribution | Personalized emails with a common Excel template and supplier-specific attachment names | [View project](projects/supplier-excel-template-distribution/README.md) |
 ### 1. Supplier Missing-Document Notifications
 
 **Purpose:** Send each supplier a consolidated table of their missing items and required documents.
