@@ -46,6 +46,7 @@ The precise list columns and attachment-naming expression remain to be documente
 Public examples must use synthetic supplier names and email addresses.
 
 ## Workflow
+<img width="428" height="697" alt="Screenshot 2026-11-29 164124" src="https://github.com/user-attachments/assets/44ba195c-8630-46de-b32f-00224fc9a6f4" />
 
 1. The user starts the flow manually when the recipient data is ready.
 2. `Get items` reads the SharePoint list.
