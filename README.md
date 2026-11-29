@@ -228,7 +228,11 @@ The repository may remain private while its publication review is in progress.
 
 <img width="535" height="641" alt="image" src="https://github.com/user-attachments/assets/3e70f12d-af77-4f99-bb53-8871de3b1279" />
 
+## Knowledge Sharing and Project Leadership
 
+Since this year, I have led a 10-person Power Automate group within the Finance Lab initiative.
+
+I run weekly sessions with finance colleagues, demonstrate workflows I have developed and help participants create automation solutions for their teams.
 ## Author
 
 **Krzysztof Ulman**
