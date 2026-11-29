@@ -42,6 +42,7 @@ The workflow uses this matching logic to prepare supplier-specific email content
 Exact input columns, filter conditions and handling of missing identifiers remain to be documented.
 
 ## Workflow
+<img width="320" height="971" alt="image" src="https://github.com/user-attachments/assets/8ef9bf6e-92ab-4127-8b96-a28d729c8c78" />
 
 1. The user starts the flow manually.
 2. The flow reads the Excel table.
