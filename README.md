@@ -205,6 +205,29 @@ Planned documentation additions:
 A separate case study covering three Power Automate Desktop workflows supporting SAP Fiori processing and backlog reduction.
 
 The repository may remain private while its publication review is in progress.
+## Additional Automations
+
+### Daily Report Attachment Processing
+
+**Problem:** A daily report attachment had to be saved manually before it could be used by Power Query.
+
+**Solution:** The workflow saves the attachment from an incoming shared-mailbox email to SharePoint and moves the email to the appropriate folder.
+
+**Scope:** Automates attachment storage and email organization. Automatic Power Query refresh is not claimed.
+
+<img width="434" height="527" alt="image" src="https://github.com/user-attachments/assets/db3438f4-6cbe-4b55-b1e8-559098f92329" />
+
+
+### File Handoff and Processing Count
+
+**Problem:** Incoming files had to be moved manually to the folder used by an existing processing robot, and the transferred items had to be counted.
+
+**Solution:** The workflow places files in the processing folder and records each item in an Excel table for automatic counting.
+
+**Scope:** Automates file handoff and tracking, not the robot’s processing logic.
+
+<img width="535" height="641" alt="image" src="https://github.com/user-attachments/assets/3e70f12d-af77-4f99-bb53-8871de3b1279" />
+
 
 ## Author
 
